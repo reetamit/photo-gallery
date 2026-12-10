@@ -3,6 +3,73 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796905653134-qfec",
+      "src": "./photos/imag0360_1-6yas.jpg",
+      "title": "Twilight Reflections Along the Shore",
+      "caption": "As evening settles over Hull, the receding tide mirrors a pastel sunset, a lone beach ball resting in the shallows, and the distant silhouette of the Ferris wheel along Nantasket Beach.",
+      "tags": [
+        "Nature",
+        "Landspace"
+      ],
+      "date": "2016-07-27",
+      "location": "Nantasket Beach",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1248
+    },
+    {
+      "id": "gh-1796905653134-9k6l",
+      "src": "./photos/fullsizerender-xdlt.jpg",
+      "title": "Cathedral of Sandstone and Light",
+      "caption": "Flowing waves of amber, violet, and ochre sandstone frame a luminous shaft of desert sun illuminating the sandy canyon floor at Upper Antelope Canyon",
+      "tags": [
+        "Nature",
+        "Landscape",
+        "Travel"
+      ],
+      "date": "2017-05-31",
+      "location": "Upper Antelope Canyon",
+      "camera": "",
+      "settings": "",
+      "width": 1076,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796905653134-14v2",
+      "src": "./photos/dsc_9348-102z.jpg",
+      "title": "Reflections of Flame and Stone",
+      "caption": "Blazing braziers dancing across the river, crackling wood smoke in the night air, and boats drifting through the glow of WaterFire Providence. Easily one of New England's most unforgettable nights.",
+      "tags": [
+        "City",
+        "Travel",
+        "Festival"
+      ],
+      "date": "2018-07-14",
+      "location": "Providence, Rhode Island",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1166
+    },
+    {
+      "id": "gh-1796905653134-o32x",
+      "src": "./photos/dsc_8901-3ama.jpg",
+      "title": "Peak Bloom in Soft Pink",
+      "caption": "Heavy with pale blush blossoms, sweeping branches frame a soft-focus sea of spring blooms—a fleeting reminder of the season's quiet renewal.",
+      "tags": [
+        "Travel",
+        "City",
+        "Festival"
+      ],
+      "date": "2018-04-06",
+      "location": "Washington DC",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796886007847-tgdo",
       "src": "./photos/snapseed-hzm7.jpg",
       "title": "Gold on the Vine",
