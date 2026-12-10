@@ -50,56 +50,6 @@
       "settings": "",
       "width": 2048,
       "height": 1365
-    },
-    {
-      "id": "photo-alpine-sunrise-jpg",
-      "src": "./photos/alpine-sunrise.jpg",
-      "title": "Alpine Sunrise",
-      "caption": "First golden alpenglow touching granite ridges above a still glacial tarn before the valley mist lifts.",
-      "tags": [
-        "Landscape",
-        "Nature",
-        "Mountains"
-      ],
-      "date": "2026-11-18",
-      "location": "Dolomites, Italy",
-      "camera": "Fujifilm X-T5",
-      "settings": "35mm · f/8 · 1/125s · ISO 160",
-      "width": 1248,
-      "height": 832
-    },
-    {
-      "id": "photo-coastal-dusk-jpg",
-      "src": "./photos/coastal-dusk.jpg",
-      "title": "Coastal Dusk",
-      "caption": "Six-second exposure softening Atlantic surf around basalt sea stacks under a pastel twilight horizon.",
-      "tags": [
-        "Landscape",
-        "Seascape",
-        "Nature"
-      ],
-      "date": "2026-10-21",
-      "location": "Vik, Iceland",
-      "camera": "Sony A7R V",
-      "settings": "24mm · f/11 · 6s · ISO 100",
-      "width": 1344,
-      "height": 756
-    },
-    {
-      "id": "photo-botanical-light-jpg",
-      "src": "./photos/botanical-light.jpg",
-      "title": "Botanical Light",
-      "caption": "Morning dew beading on forest fern fronds illuminated by warm backlit canopy bokeh.",
-      "tags": [
-        "Macro",
-        "Nature"
-      ],
-      "date": "2026-10-08",
-      "location": "Olympic Peninsula, WA",
-      "camera": "Nikon Z8",
-      "settings": "105mm · f/4 · 1/250s · ISO 400",
-      "width": 1024,
-      "height": 1024
     }
   ]
 }
