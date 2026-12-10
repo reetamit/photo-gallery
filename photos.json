@@ -3,6 +3,23 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796881245175-79zh",
+      "src": "./photos/dsc_7709-xqzh.jpg",
+      "title": "Rainbow Falls",
+      "caption": "Hikers cross the historic stone bridge above Triple Cascade as Rainbow Falls pours down the layered gorge walls in Watkins Glen State Park",
+      "tags": [
+        "Nature",
+        "Landspace",
+        "Travel"
+      ],
+      "date": "2017-04-26",
+      "location": "Watkins Glen State Park, NY",
+      "camera": "",
+      "settings": "",
+      "width": 2048,
+      "height": 1365
+    },
+    {
       "id": "photo-alpine-sunrise-jpg",
       "src": "./photos/alpine-sunrise.jpg",
       "title": "Alpine Sunrise",
