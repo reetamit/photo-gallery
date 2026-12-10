@@ -3,6 +3,38 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796883622664-v15e",
+      "src": "./photos/dsc_2724-b1my.jpg",
+      "title": "The Kanc",
+      "caption": "Where autumn leaves meet the first snowfall.",
+      "tags": [
+        "Travel",
+        "Nature"
+      ],
+      "date": "2016-02-09",
+      "location": "Kancamagus Highway",
+      "camera": "",
+      "settings": "",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "id": "gh-1796883622664-zjpj",
+      "src": "./photos/special1-1-of-1-yhaj.jpg",
+      "title": "Winter Milky Way at Frosty Drew",
+      "caption": "Chasing the Milky Way under some of the darkest skies in Southern New England at Frosty Drew Observatory.",
+      "tags": [
+        "Travel",
+        "Nature"
+      ],
+      "date": "2015-06-09",
+      "location": "Frosty Drew Observatory",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796881245175-79zh",
       "src": "./photos/dsc_7709-xqzh.jpg",
       "title": "Rainbow Falls",
