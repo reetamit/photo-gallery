@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Still &amp; Light — Photo Gallery</title>
+  <meta name="description" content="Still &amp; Light — Curated Light &amp; Moments photography gallery." />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%230d0e11'/%3E%3Cg stroke='%239ca3af' stroke-opacity='0.45' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='60' y1='8' x2='60' y2='24'/%3E%3Cline x1='60' y1='96' x2='60' y2='112'/%3E%3Cline x1='8' y1='60' x2='24' y2='60'/%3E%3Cline x1='96' y1='60' x2='112' y2='60'/%3E%3Cline x1='23' y1='23' x2='34' y2='34'/%3E%3Cline x1='86' y1='86' x2='97' y2='97'/%3E%3Cline x1='97' y1='23' x2='86' y2='34'/%3E%3Cline x1='34' y1='86' x2='23' y2='97'/%3E%3C/g%3E%3Cg fill='none' stroke='%23d6a836' stroke-width='6' stroke-linejoin='round'%3E%3Cpath d='M52 37 V95 M52 37 H63 A13.5 13.5 0 0 1 63 64 H52 M52 64 H65 A15.5 15.5 0 0 1 65 95 H52'/%3E%3Cpath d='M40 24 V84 M40 25 H54 A15 15 0 0 1 54 55 H40 M51 55 L70 84'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- Public Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-block">
+          <div class="brand-row">
+            <span class="brand-aperture" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none">
+                <g class="logo-rays" stroke-width="1.4" stroke-linecap="round">
+                  <line x1="80.0" y1="60.0" x2="117.0" y2="60.0" />
+                  <line x1="84.1" y1="66.5" x2="101.5" y2="71.1" />
+                  <line x1="77.3" y1="70.0" x2="105.9" y2="86.5" />
+                  <line x1="77.7" y1="77.7" x2="90.4" y2="90.4" />
+                  <line x1="70.0" y1="77.3" x2="86.5" y2="105.9" />
+                  <line x1="66.5" y1="84.1" x2="71.1" y2="101.5" />
+                  <line x1="60.0" y1="80.0" x2="60.0" y2="117.0" />
+                  <line x1="53.5" y1="84.1" x2="48.9" y2="101.5" />
+                  <line x1="50.0" y1="77.3" x2="33.5" y2="105.9" />
+                  <line x1="42.3" y1="77.7" x2="29.6" y2="90.4" />
+                  <line x1="42.7" y1="70.0" x2="14.1" y2="86.5" />
+                  <line x1="35.9" y1="66.5" x2="18.5" y2="71.1" />
+                  <line x1="40.0" y1="60.0" x2="3.0" y2="60.0" />
+                  <line x1="35.9" y1="53.5" x2="18.5" y2="48.9" />
+                  <line x1="42.7" y1="50.0" x2="14.1" y2="33.5" />
+                  <line x1="42.3" y1="42.3" x2="29.6" y2="29.6" />
+                  <line x1="50.0" y1="42.7" x2="33.5" y2="14.1" />
+                  <line x1="53.5" y1="35.9" x2="48.9" y2="18.5" />
+                  <line x1="60.0" y1="40.0" x2="60.0" y2="3.0" />
+                  <line x1="66.5" y1="35.9" x2="71.1" y2="18.5" />
+                  <line x1="70.0" y1="42.7" x2="86.5" y2="14.1" />
+                  <line x1="77.7" y1="42.3" x2="90.4" y2="29.6" />
+                  <line x1="77.3" y1="50.0" x2="105.9" y2="33.5" />
+                  <line x1="84.1" y1="53.5" x2="101.5" y2="48.9" />
+                </g>
+                <g class="logo-monogram" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round">
+                  <path d="M52 37 V95 M52 37 H63 A13.5 13.5 0 0 1 63 64 H52 M52 64 H65 A15.5 15.5 0 0 1 65 95 H52" />
+                </g>
+                <g class="logo-knockout" stroke-width="9" stroke-linecap="butt" stroke-linejoin="round">
+                  <path d="M40 25 H54 A15 15 0 0 1 54 55 H40" />
+                  <path d="M51 55 L70 84" />
+                </g>
+                <g class="logo-monogram" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round">
+                  <path d="M40 24 V84" />
+                  <path d="M40 25 H54 A15 15 0 0 1 54 55 H40" />
+                  <path d="M51 55 L70 84" />
+                </g>
+              </svg>
+            </span>
+            <div>
+              <h1 id="gallery-title" class="gallery-title">Still &amp; Light</h1>
+              <p id="gallery-subtitle" class="gallery-subtitle">Curated Light &amp; Moments</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-controls">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input id="search-input" type="search" placeholder="Search titles, tags, camera..."
+              aria-label="Search photos" autocomplete="off" />
+          </div>
+
+          <div class="view-switcher" role="group" aria-label="Gallery layout">
+            <button type="button" class="icon-btn active" data-view="masonry" title="Masonry view" aria-pressed="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect width="7" height="9" x="3" y="3" rx="1" />
+                <rect width="7" height="5" x="14" y="3" rx="1" />
+                <rect width="7" height="9" x="14" y="12" rx="1" />
+                <rect width="7" height="5" x="3" y="16" rx="1" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" data-view="grid" title="Square grid view" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect width="7" height="7" x="3" y="3" rx="1" />
+                <rect width="7" height="7" x="14" y="3" rx="1" />
+                <rect width="7" height="7" x="14" y="14" rx="1" />
+                <rect width="7" height="7" x="3" y="14" rx="1" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" data-view="timeline" title="Timeline view" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="8" y1="6" x2="21" y2="6" />
+                <line x1="8" y1="12" x2="21" y2="12" />
+                <line x1="8" y1="18" x2="21" y2="18" />
+                <line x1="3" y1="6" x2="3.01" y2="6" />
+                <line x1="3" y1="12" x2="3.01" y2="12" />
+                <line x1="3" y1="18" x2="3.01" y2="18" />
+              </svg>
+            </button>
+          </div>
+
+          <button id="theme-toggle" type="button" class="icon-btn" title="Toggle light/dark theme"
+            aria-label="Toggle color theme">
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Filter & Status Bar -->
+    <section class="toolbar" aria-label="Filter and sort photos">
+      <div class="toolbar-inner">
+        <div id="tag-filters" class="tag-filters" role="tablist" aria-label="Filter by album or tag">
+          <button type="button" class="tag-pill active" data-tag="all">All</button>
+        </div>
+
+        <div class="toolbar-right">
+          <span id="photo-count" class="photo-count">0 photos</span>
+          <label class="sort-wrap">
+            <span class="sr-only">Sort photos</span>
+            <select id="sort-select" class="sort-select" aria-label="Sort photos">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Gallery Container -->
+    <main class="gallery-main">
+      <div id="gallery-container" class="gallery-container view-masonry" aria-live="polite"></div>
+
+      <div id="empty-state" class="empty-state hidden">
+        <div class="empty-card">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+            <circle cx="9" cy="9" r="2" />
+            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+          </svg>
+          <h2 id="empty-title">No photos match your filter</h2>
+          <p id="empty-subtitle">Try clearing your search or selecting another album.</p>
+          <div class="empty-actions">
+            <button id="empty-reset-btn" type="button" class="btn btn-secondary">Show all photos</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+
+      <p>
+        &copy; <span id="copyright-year">2026</span> Reetam Biswas &middot; Still &amp; Light &middot; Curated Light
+        &amp; Moments &middot; All rights reserved &middot;
+      </p>
+    </footer>
+  </div>
+
+  <!-- Public Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-meta-left">
+          <span id="lb-counter" class="lb-counter">1 / 1</span>
+          <span id="lb-source-badge" class="lb-source-badge hidden">Published</span>
+        </div>
+        <div class="lightbox-actions">
+          <button id="lb-zoom-btn" type="button" class="icon-btn" title="Zoom (Z)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+              <path d="M11 8v6" />
+              <path d="M8 11h6" />
+            </svg>
+          </button>
+          <button id="lb-info-btn" type="button" class="icon-btn active" title="Toggle info panel (I)"
+            aria-pressed="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 16v-4" />
+              <path d="M12 8h.01" />
+            </svg>
+          </button>
+          <a id="lb-download-btn" class="icon-btn" download title="Download photo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </a>
+          <button id="lb-close-btn" type="button" class="icon-btn" title="Close (Esc)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-body">
+        <div class="lightbox-stage">
+          <button id="lb-prev-btn" type="button" class="lb-nav lb-prev" title="Previous (Left Arrow)"
+            aria-label="Previous photo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+
+          <div id="lb-image-wrap" class="lb-image-wrap">
+            <img id="lb-img" src="" alt="" />
+          </div>
+
+          <button id="lb-next-btn" type="button" class="lb-nav lb-next" title="Next (Right Arrow)"
+            aria-label="Next photo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+
+        <aside id="lb-sidebar" class="lightbox-sidebar">
+          <h2 id="lb-title" class="lb-title"></h2>
+          <p id="lb-caption" class="lb-caption"></p>
+
+          <dl class="lb-details">
+            <div class="lb-detail-row" id="lb-date-row">
+              <dt>Captured</dt>
+              <dd id="lb-date"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-location-row">
+              <dt>Location</dt>
+              <dd id="lb-location"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-camera-row">
+              <dt>Camera</dt>
+              <dd id="lb-camera"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-settings-row">
+              <dt>Exposure</dt>
+              <dd id="lb-settings"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-dims-row">
+              <dt>Dimensions</dt>
+              <dd id="lb-dims"></dd>
+            </div>
+          </dl>
+
+          <div id="lb-tags" class="lb-tags"></div>
+        </aside>
+      </div>
+
+      <div id="lb-filmstrip" class="lightbox-filmstrip" aria-label="Photo thumbnails"></div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>

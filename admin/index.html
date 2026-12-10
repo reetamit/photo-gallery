@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-admin-mode="true">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Still &amp; Light Admin — Photo Gallery</title>
+  <meta name="description" content="Admin portal for Still &amp; Light photo gallery." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%230d0e11'/%3E%3Cg stroke='%239ca3af' stroke-opacity='0.45' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='60' y1='8' x2='60' y2='24'/%3E%3Cline x1='60' y1='96' x2='60' y2='112'/%3E%3Cline x1='8' y1='60' x2='24' y2='60'/%3E%3Cline x1='96' y1='60' x2='112' y2='60'/%3E%3Cline x1='23' y1='23' x2='34' y2='34'/%3E%3Cline x1='86' y1='86' x2='97' y2='97'/%3E%3Cline x1='97' y1='23' x2='86' y2='34'/%3E%3Cline x1='34' y1='86' x2='23' y2='97'/%3E%3C/g%3E%3Cg fill='none' stroke='%23d6a836' stroke-width='6' stroke-linejoin='round'%3E%3Cpath d='M52 37 V95 M52 37 H63 A13.5 13.5 0 0 1 63 64 H52 M52 64 H65 A15.5 15.5 0 0 1 65 95 H52'/%3E%3Cpath d='M40 24 V84 M40 25 H54 A15 15 0 0 1 54 55 H40 M51 55 L70 84'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <!-- Admin Login Gate -->
+  <section id="admin-login-screen" class="admin-login-screen">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="brand-aperture" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="none">
+            <g class="logo-rays" stroke-width="1.4" stroke-linecap="round">
+              <line x1="80.0" y1="60.0" x2="117.0" y2="60.0" />
+              <line x1="84.1" y1="66.5" x2="101.5" y2="71.1" />
+              <line x1="77.3" y1="70.0" x2="105.9" y2="86.5" />
+              <line x1="77.7" y1="77.7" x2="90.4" y2="90.4" />
+              <line x1="70.0" y1="77.3" x2="86.5" y2="105.9" />
+              <line x1="66.5" y1="84.1" x2="71.1" y2="101.5" />
+              <line x1="60.0" y1="80.0" x2="60.0" y2="117.0" />
+              <line x1="53.5" y1="84.1" x2="48.9" y2="101.5" />
+              <line x1="50.0" y1="77.3" x2="33.5" y2="105.9" />
+              <line x1="42.3" y1="77.7" x2="29.6" y2="90.4" />
+              <line x1="42.7" y1="70.0" x2="14.1" y2="86.5" />
+              <line x1="35.9" y1="66.5" x2="18.5" y2="71.1" />
+              <line x1="40.0" y1="60.0" x2="3.0" y2="60.0" />
+              <line x1="35.9" y1="53.5" x2="18.5" y2="48.9" />
+              <line x1="42.7" y1="50.0" x2="14.1" y2="33.5" />
+              <line x1="42.3" y1="42.3" x2="29.6" y2="29.6" />
+              <line x1="50.0" y1="42.7" x2="33.5" y2="14.1" />
+              <line x1="53.5" y1="35.9" x2="48.9" y2="18.5" />
+              <line x1="60.0" y1="40.0" x2="60.0" y2="3.0" />
+              <line x1="66.5" y1="35.9" x2="71.1" y2="18.5" />
+              <line x1="70.0" y1="42.7" x2="86.5" y2="14.1" />
+              <line x1="77.7" y1="42.3" x2="90.4" y2="29.6" />
+              <line x1="77.3" y1="50.0" x2="105.9" y2="33.5" />
+              <line x1="84.1" y1="53.5" x2="101.5" y2="48.9" />
+            </g>
+            <g class="logo-monogram" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round">
+              <path d="M52 37 V95 M52 37 H63 A13.5 13.5 0 0 1 63 64 H52 M52 64 H65 A15.5 15.5 0 0 1 65 95 H52" />
+            </g>
+            <g class="logo-knockout" stroke-width="9" stroke-linecap="butt" stroke-linejoin="round">
+              <path d="M40 25 H54 A15 15 0 0 1 54 55 H40" />
+              <path d="M51 55 L70 84" />
+            </g>
+            <g class="logo-monogram" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round">
+              <path d="M40 24 V84" />
+              <path d="M40 25 H54 A15 15 0 0 1 54 55 H40" />
+              <path d="M51 55 L70 84" />
+            </g>
+          </svg>
+        </span>
+        <div>
+          <h1 class="login-title">Still &amp; Light</h1>
+          <p class="login-subtitle">Admin Sign In · Curated Light &amp; Moments</p>
+        </div>
+      </div>
+
+      <form id="admin-login-form" class="form-stack">
+        <label class="form-field">
+          <span>Admin User ID</span>
+          <input id="login-userid" type="text" placeholder="admin" autocomplete="username" required />
+        </label>
+        <label class="form-field">
+          <span>Password</span>
+          <input id="login-password" type="password" placeholder="••••••••" autocomplete="current-password" required />
+        </label>
+        <label class="checkbox-row">
+          <input id="login-remember" type="checkbox" />
+          <span>Keep me signed in on this browser</span>
+        </label>
+
+        <div id="login-error" class="status-banner error hidden" role="alert"></div>
+
+        <button id="login-submit-btn" type="submit" class="btn btn-primary btn-full">Sign In to Admin</button>
+      </form>
+
+      <div id="login-default-hint" class="login-hint hidden">
+        Starter credentials: <code>admin</code> / <code>changeme123</code> — change anytime inside <strong>Admin Settings</strong> or via <code>npm run set-admin</code>.
+      </div>
+
+      <div class="login-footer">
+        <a href="../" class="text-link">← Back to Public Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Authenticated Admin Workspace -->
+  <div id="admin-app-shell" class="app-shell hidden">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-block">
+          <div class="brand-row">
+            <span class="brand-aperture" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none">
+                <g class="logo-rays" stroke-width="1.4" stroke-linecap="round">
+                  <line x1="80.0" y1="60.0" x2="117.0" y2="60.0" />
+                  <line x1="84.1" y1="66.5" x2="101.5" y2="71.1" />
+                  <line x1="77.3" y1="70.0" x2="105.9" y2="86.5" />
+                  <line x1="77.7" y1="77.7" x2="90.4" y2="90.4" />
+                  <line x1="70.0" y1="77.3" x2="86.5" y2="105.9" />
+                  <line x1="66.5" y1="84.1" x2="71.1" y2="101.5" />
+                  <line x1="60.0" y1="80.0" x2="60.0" y2="117.0" />
+                  <line x1="53.5" y1="84.1" x2="48.9" y2="101.5" />
+                  <line x1="50.0" y1="77.3" x2="33.5" y2="105.9" />
+                  <line x1="42.3" y1="77.7" x2="29.6" y2="90.4" />
+                  <line x1="42.7" y1="70.0" x2="14.1" y2="86.5" />
+                  <line x1="35.9" y1="66.5" x2="18.5" y2="71.1" />
+                  <line x1="40.0" y1="60.0" x2="3.0" y2="60.0" />
+                  <line x1="35.9" y1="53.5" x2="18.5" y2="48.9" />
+                  <line x1="42.7" y1="50.0" x2="14.1" y2="33.5" />
+                  <line x1="42.3" y1="42.3" x2="29.6" y2="29.6" />
+                  <line x1="50.0" y1="42.7" x2="33.5" y2="14.1" />
+                  <line x1="53.5" y1="35.9" x2="48.9" y2="18.5" />
+                  <line x1="60.0" y1="40.0" x2="60.0" y2="3.0" />
+                  <line x1="66.5" y1="35.9" x2="71.1" y2="18.5" />
+                  <line x1="70.0" y1="42.7" x2="86.5" y2="14.1" />
+                  <line x1="77.7" y1="42.3" x2="90.4" y2="29.6" />
+                  <line x1="77.3" y1="50.0" x2="105.9" y2="33.5" />
+                  <line x1="84.1" y1="53.5" x2="101.5" y2="48.9" />
+                </g>
+                <g class="logo-monogram" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round">
+                  <path d="M52 37 V95 M52 37 H63 A13.5 13.5 0 0 1 63 64 H52 M52 64 H65 A15.5 15.5 0 0 1 65 95 H52" />
+                </g>
+                <g class="logo-knockout" stroke-width="9" stroke-linecap="butt" stroke-linejoin="round">
+                  <path d="M40 25 H54 A15 15 0 0 1 54 55 H40" />
+                  <path d="M51 55 L70 84" />
+                </g>
+                <g class="logo-monogram" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="round">
+                  <path d="M40 24 V84" />
+                  <path d="M40 25 H54 A15 15 0 0 1 54 55 H40" />
+                  <path d="M51 55 L70 84" />
+                </g>
+              </svg>
+            </span>
+            <div>
+              <div class="title-with-badge">
+                <h1 id="gallery-title" class="gallery-title">Still &amp; Light</h1>
+                <span class="admin-pill">Admin</span>
+              </div>
+              <p id="gallery-subtitle" class="gallery-subtitle">Curated Light &amp; Moments</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-controls">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search titles, tags, camera..."
+              aria-label="Search photos"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="view-switcher" role="group" aria-label="Gallery layout">
+            <button type="button" class="icon-btn active" data-view="masonry" title="Masonry view" aria-pressed="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/>
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" data-view="grid" title="Square grid view" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" data-view="timeline" title="Timeline view" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+              </svg>
+            </button>
+          </div>
+
+          <button id="theme-toggle" type="button" class="icon-btn" title="Toggle light/dark theme" aria-label="Toggle color theme">
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+
+          <button id="github-settings-btn" type="button" class="btn btn-secondary" title="Configure GitHub Pages publishing & admin settings">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+            <span class="gh-label">GitHub Sync</span>
+            <span id="github-status-dot" class="status-dot" aria-hidden="true"></span>
+          </button>
+
+          <button id="open-add-btn" type="button" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="M12 5v14"/>
+            </svg>
+            <span>Add Photos</span>
+          </button>
+
+          <a href="../" class="btn btn-secondary" title="Open public gallery">Public View</a>
+          <button id="admin-logout-btn" type="button" class="btn btn-secondary" title="Sign out of Admin">Sign Out</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Filter & Status Bar -->
+    <section class="toolbar" aria-label="Filter and sort photos">
+      <div class="toolbar-inner">
+        <div id="tag-filters" class="tag-filters" role="tablist" aria-label="Filter by album or tag">
+          <button type="button" class="tag-pill active" data-tag="all">All</button>
+        </div>
+
+        <div class="toolbar-right">
+          <span id="photo-count" class="photo-count">0 photos</span>
+          <label class="sort-wrap">
+            <span class="sr-only">Sort photos</span>
+            <select id="sort-select" class="sort-select" aria-label="Sort photos">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Pages Deploy Progress Banner -->
+    <div id="deploy-status-banner" class="deploy-banner hidden" role="status">
+      <div class="drafts-banner-inner">
+        <div class="drafts-info">
+          <span id="deploy-badge" class="draft-badge">Deploying</span>
+          <span id="deploy-status-text">Pushed changes to GitHub. Waiting for GitHub Pages build...</span>
+        </div>
+        <div class="drafts-actions">
+          <a id="deploy-commit-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary hidden">View Commit</a>
+          <button id="deploy-refresh-btn" type="button" class="btn btn-small btn-primary">Refresh Gallery</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Local Drafts Banner -->
+    <div id="drafts-banner" class="drafts-banner hidden" role="status">
+      <div class="drafts-banner-inner">
+        <div class="drafts-info">
+          <span class="draft-badge">Local Drafts</span>
+          <span id="drafts-banner-text">You have local photos saved in this browser.</span>
+        </div>
+        <div class="drafts-actions">
+          <button id="publish-drafts-btn" type="button" class="btn btn-small btn-primary">Publish to GitHub</button>
+          <button id="export-manifest-btn" type="button" class="btn btn-small btn-secondary">Export Bundle</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Gallery Container -->
+    <main class="gallery-main">
+      <div id="gallery-container" class="gallery-container view-masonry" aria-live="polite"></div>
+
+      <div id="empty-state" class="empty-state hidden">
+        <div class="empty-card">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+          </svg>
+          <h2 id="empty-title">No photos match your filter</h2>
+          <p id="empty-subtitle">Try clearing your search or add new photographs to your gallery.</p>
+          <div class="empty-actions">
+            <button id="empty-reset-btn" type="button" class="btn btn-secondary">Show all photos</button>
+            <button id="empty-add-btn" type="button" class="btn btn-primary">+ Add Photos</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Still &amp; Light Admin Portal ·
+        <button id="footer-settings-link" type="button" class="text-link">GitHub Sync &amp; Credentials</button> ·
+        <button id="footer-add-link" type="button" class="text-link">Add new photos</button> ·
+        <a href="../" class="text-link">Public Gallery</a>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Admin Lightbox Modal (includes Edit & Delete) -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-meta-left">
+          <span id="lb-counter" class="lb-counter">1 / 1</span>
+          <span id="lb-source-badge" class="lb-source-badge">Published</span>
+        </div>
+        <div class="lightbox-actions">
+          <button id="lb-zoom-btn" type="button" class="icon-btn" title="Zoom (Z)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+            </svg>
+          </button>
+          <button id="lb-info-btn" type="button" class="icon-btn active" title="Toggle info panel (I)" aria-pressed="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
+            </svg>
+          </button>
+          <button id="lb-edit-btn" type="button" class="icon-btn" title="Edit details">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
+            </svg>
+          </button>
+          <a id="lb-download-btn" class="icon-btn" download title="Download photo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </a>
+          <button id="lb-delete-btn" type="button" class="icon-btn danger" title="Delete photo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+            </svg>
+          </button>
+          <button id="lb-close-btn" type="button" class="icon-btn" title="Close (Esc)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-body">
+        <div class="lightbox-stage">
+          <button id="lb-prev-btn" type="button" class="lb-nav lb-prev" title="Previous (Left Arrow)" aria-label="Previous photo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+          </button>
+
+          <div id="lb-image-wrap" class="lb-image-wrap">
+            <img id="lb-img" src="" alt="" />
+          </div>
+
+          <button id="lb-next-btn" type="button" class="lb-nav lb-next" title="Next (Right Arrow)" aria-label="Next photo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+
+        <aside id="lb-sidebar" class="lightbox-sidebar">
+          <h2 id="lb-title" class="lb-title"></h2>
+          <p id="lb-caption" class="lb-caption"></p>
+
+          <dl class="lb-details">
+            <div class="lb-detail-row" id="lb-date-row">
+              <dt>Captured</dt>
+              <dd id="lb-date"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-location-row">
+              <dt>Location</dt>
+              <dd id="lb-location"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-camera-row">
+              <dt>Camera</dt>
+              <dd id="lb-camera"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-settings-row">
+              <dt>Exposure</dt>
+              <dd id="lb-settings"></dd>
+            </div>
+            <div class="lb-detail-row" id="lb-dims-row">
+              <dt>Dimensions</dt>
+              <dd id="lb-dims"></dd>
+            </div>
+          </dl>
+
+          <div id="lb-tags" class="lb-tags"></div>
+        </aside>
+      </div>
+
+      <div id="lb-filmstrip" class="lightbox-filmstrip" aria-label="Photo thumbnails"></div>
+    </div>
+  </div>
+
+  <!-- Add Photos Modal -->
+  <div id="add-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="add-modal-title">
+    <div class="modal-backdrop" data-close-modal="add-modal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <h2 id="add-modal-title">Add Photos to Gallery</h2>
+          <p class="modal-subtitle">Publish directly to GitHub to refresh your live website, or save local drafts first.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="add-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="upload-tab">Upload Files</button>
+        <button type="button" class="tab-btn" data-tab="url-tab">From Image URL</button>
+        <button type="button" class="tab-btn" data-tab="cli-tab">Git / CLI Workflow</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="upload-tab" class="tab-panel active">
+          <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Drop photos here or click to browse">
+            <input id="file-input" type="file" accept="image/*" multiple class="sr-only" />
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+            <p class="drop-title">Drag &amp; drop photos here, or <span class="accent-link">browse files</span></p>
+            <p class="drop-hint">Supports JPG, PNG, WebP, GIF, AVIF · Automatically extracts EXIF camera &amp; date metadata</p>
+          </div>
+        </div>
+
+        <div id="url-tab" class="tab-panel">
+          <form id="url-add-form" class="url-form">
+            <label for="url-photo-input" class="field-label">Direct Image URL</label>
+            <div class="url-input-row">
+              <input id="url-photo-input" type="url" placeholder="https://example.com/photo.jpg" required />
+              <button type="submit" class="btn btn-secondary">Stage URL</button>
+            </div>
+            <p class="field-hint">Tip: You can edit its title, album tags, and caption once staged below.</p>
+          </form>
+        </div>
+
+        <div id="cli-tab" class="tab-panel">
+          <div class="cli-guide">
+            <h3>Option A: Drop files into Git &amp; push</h3>
+            <p>Drop your images into the <code>photos/</code> folder and run the sync script (or let GitHub Actions auto-index them on push):</p>
+            <pre><code>cp ~/Pictures/*.jpg photos/
+npm run sync
+git add photos photos.json
+git commit -m "Add new photos"
+git push</code></pre>
+            <h3>Option B: Publish directly from Admin</h3>
+            <p>Configure a Fine-grained GitHub Personal Access Token under <strong>GitHub Sync</strong> and click <strong>Save &amp; Publish to GitHub</strong> below. This commits your images + updated <code>photos.json</code> and triggers GitHub Pages to refresh your site.</p>
+          </div>
+        </div>
+
+        <div id="staging-section" class="staging-section hidden">
+          <div class="staging-header">
+            <h3 id="staging-count">Staged Photos (0)</h3>
+            <div class="batch-tag-row">
+              <input id="batch-tags-input" type="text" placeholder="Apply tags to all (e.g. Travel, Japan)" />
+              <button id="apply-batch-tags-btn" type="button" class="btn btn-small btn-secondary">Apply to all</button>
+            </div>
+          </div>
+          <div id="staging-list" class="staging-list"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="save-mode-note">
+          <span id="save-destination-label">Saves locally in browser IndexedDB or publishes to GitHub</span>
+        </div>
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="add-modal">Cancel</button>
+          <button id="save-local-btn" type="button" class="btn btn-secondary" disabled>Save Draft</button>
+          <button id="save-github-btn" type="button" class="btn btn-primary" disabled>Save &amp; Publish to GitHub</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Photo Modal -->
+  <div id="edit-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+    <div class="modal-backdrop" data-close-modal="edit-modal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="edit-modal-title">Edit Photo Details</h2>
+        <button type="button" class="icon-btn" data-close-modal="edit-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <form id="edit-photo-form" class="modal-body form-stack">
+        <input type="hidden" id="edit-photo-id" />
+        <label class="form-field">
+          <span>Title</span>
+          <input id="edit-title" type="text" required />
+        </label>
+        <label class="form-field">
+          <span>Caption</span>
+          <textarea id="edit-caption" rows="3"></textarea>
+        </label>
+        <div class="form-row-2">
+          <label class="form-field">
+            <span>Tags (comma-separated)</span>
+            <input id="edit-tags" type="text" placeholder="Nature, Sunrise" />
+          </label>
+          <label class="form-field">
+            <span>Date</span>
+            <input id="edit-date" type="date" />
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label class="form-field">
+            <span>Location</span>
+            <input id="edit-location" type="text" placeholder="Kyoto, Japan" />
+          </label>
+          <label class="form-field">
+            <span>Camera</span>
+            <input id="edit-camera" type="text" placeholder="Fujifilm X-T5" />
+          </label>
+        </div>
+        <div class="modal-footer-inline">
+          <button type="button" class="btn btn-secondary" data-close-modal="edit-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- GitHub Sync & Admin Credentials Modal -->
+  <div id="github-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="github-modal-title">
+    <div class="modal-backdrop" data-close-modal="github-modal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <h2 id="github-modal-title">GitHub Sync &amp; Admin Settings</h2>
+          <p class="modal-subtitle">Connect your GitHub repository to publish photos and update admin credentials.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="github-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body form-stack">
+        <form id="github-settings-form" class="form-stack">
+          <h3 class="section-heading">GitHub Pages Repository</h3>
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>GitHub Owner / Username</span>
+              <input id="gh-owner" type="text" placeholder="your-username" required />
+            </label>
+            <label class="form-field">
+              <span>Repository Name</span>
+              <input id="gh-repo" type="text" placeholder="photo-gallery" required />
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>Branch</span>
+              <input id="gh-branch" type="text" value="main" required />
+            </label>
+            <label class="form-field">
+              <span>Photos Directory</span>
+              <input id="gh-folder" type="text" value="photos" required />
+            </label>
+          </div>
+          <label class="form-field">
+            <span>Fine-grained Personal Access Token (Contents: Read &amp; Write)</span>
+            <input id="gh-token" type="password" placeholder="github_pat_..." autocomplete="off" />
+            <small class="field-hint">Stored only in this browser's localStorage. Required to push photos directly to GitHub.</small>
+          </label>
+
+          <div id="gh-test-result" class="status-banner hidden"></div>
+
+          <div class="modal-footer-inline space-between">
+            <button id="gh-clear-btn" type="button" class="btn btn-secondary">Disconnect</button>
+            <div class="btn-group">
+              <button id="gh-test-btn" type="button" class="btn btn-secondary">Test Connection</button>
+              <button type="submit" class="btn btn-primary">Save GitHub Settings</button>
+            </div>
+          </div>
+        </form>
+
+        <hr class="section-divider" />
+
+        <form id="admin-credentials-form" class="form-stack">
+          <h3 class="section-heading">Admin Login Credentials</h3>
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>New Admin User ID</span>
+              <input id="cred-userid" type="text" placeholder="admin" required />
+            </label>
+            <label class="form-field">
+              <span>New Password</span>
+              <input id="cred-password" type="password" placeholder="Enter new password" minlength="6" required />
+            </label>
+          </div>
+          <small class="field-hint">Updates SHA-256 credentials in this browser and commits <code>admin-config.json</code> to GitHub if connected.</small>
+          <div class="modal-footer-inline">
+            <button type="submit" class="btn btn-secondary">Update Admin Credentials</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "atelier-photo-gallery",
+  "version": "1.0.0",
+  "description": "Static, GitHub Pages-ready photography gallery with in-browser IndexedDB uploads, EXIF extraction, and direct GitHub Pages publishing.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "sync": "node scripts/sync-photos.mjs",
+    "set-admin": "node scripts/set-admin.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "photo-gallery",
+    "github-pages",
+    "static-site",
+    "exif",
+    "indexeddb"
+  ],
+  "license": "MIT"
+}
