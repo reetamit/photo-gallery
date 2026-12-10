@@ -3,6 +3,339 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796907923232-ue5e",
+      "src": "./photos/dsc_8862-f09d.jpg",
+      "title": "Spring Along the Tidal Basin",
+      "caption": "Framed by delicate pink and white blossoms, the Jefferson Memorial stands timelessly across the Tidal Basin—nothing beats spring in D.C.",
+      "tags": [
+        "Travel",
+        "City",
+        "Landscape",
+        "Nature"
+      ],
+      "date": "2018-04-06",
+      "location": "Washington DC",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1266
+    },
+    {
+      "id": "gh-1796907923232-nxeq",
+      "src": "./photos/dsc_8474-cfdw.jpg",
+      "title": "Bridge Through the Autumn Valley",
+      "caption": "Spanning a shallow, stone-lined mountain creek, a rustic steel footbridge leads toward a red-roofed lodge nestled beneath rolling hills ablaze with peak autumn foliage.",
+      "tags": [
+        "Travel",
+        "Fall",
+        "Landscape"
+      ],
+      "date": "2017-10-08",
+      "location": "Vermont Route 100",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1260
+    },
+    {
+      "id": "gh-1796907923232-8ngi",
+      "src": "./photos/dsc_8370-1104.jpg",
+      "title": "Teriyaki Drizzle After Dark",
+      "caption": "Shot against a deep black backdrop, inside-out sushi rolls filled with crisp vegetables and savory protein glisten under a rich glaze, sesame seeds, and bright green cilantro leaves.",
+      "tags": [
+        "Food",
+        "Macro"
+      ],
+      "date": "2016-06-08",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-e0nv",
+      "src": "./photos/dsc_8370-mu3e.jpg",
+      "title": "DSC 8370",
+      "caption": "",
+      "tags": [],
+      "date": "2016-06-08",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-7oa2",
+      "src": "./photos/dsc_8359-9uk8.jpg",
+      "title": "Golden Mango Mousse with Chocolate Swirl",
+      "caption": "Served in stemmed glasses against a dramatic dark backdrop, silky golden mango mousse meets ribbons of rich chocolate syrup and billowy peaks of whipped cream.",
+      "tags": [
+        "Food",
+        "Macro"
+      ],
+      "date": "2016-06-05",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-zef1",
+      "src": "./photos/dsc_8357-bra1.jpg",
+      "title": "Crimson Roof & Autumn Ridge",
+      "caption": "Framed by a rolling green pasture and a rustic wooden fence, a faded barn with a sun-bleached red metal roof stands quietly beneath Vermont hills ablaze with peak fall color.",
+      "tags": [
+        "Travel",
+        "Landscape",
+        "Nature",
+        "Fall"
+      ],
+      "date": "2017-10-08",
+      "location": "Vermont",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-b65e",
+      "src": "./photos/dsc_8217-b0ar.jpg",
+      "title": "Autumn Mirror at Shadow Lake",
+      "caption": "Beneath an overcast New Hampshire sky, a bright red and white waterwheel sits quietly beside still waters, mirroring rolling White Mountain ridges ablaze with peak October color.",
+      "tags": [
+        "Nature",
+        "Landscape",
+        "Fall"
+      ],
+      "date": "2017-10-07",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-5gwk",
+      "src": "./photos/dsc_8032-71jt.jpg",
+      "title": "Emerald Waters at Green Lakes",
+      "caption": "Tangled northern white cedar trunks lean out over the luminous, mineral-rich shallows of Green Lake—a rare glacial plunge pool glowing beneath a canopy of Upstate New York forest.",
+      "tags": [
+        "Nature",
+        "Landscape",
+        "Travel"
+      ],
+      "date": "2016-05-29",
+      "location": "Green Lakes State Park",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-eqlo",
+      "src": "./photos/dsc_7973edit-zhd4.jpg",
+      "title": "Into the Golden Haze",
+      "caption": "Following the double yellow line down into a vast desert basin, where windblown golden dust glows at the foot of layered blue mountain ridges in Death Valley National Park.",
+      "tags": [
+        "Travel",
+        "Nature",
+        "Landscape"
+      ],
+      "date": "2017-09-08",
+      "location": "Death Valley National Park",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-0rb2",
+      "src": "./photos/dsc_7970-o70v.jpg",
+      "title": "Twilight Over Mineral Ridges",
+      "caption": "Framed by weathered desert brush and a winding line of wooden utility poles, eroded clay hills glow in soft pastels beneath the brooding dark peaks of Death Valley National Park.",
+      "tags": [
+        "Nature",
+        "Landscape",
+        "Mountains"
+      ],
+      "date": "2017-09-08",
+      "location": "Furnace Creek",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1338
+    },
+    {
+      "id": "gh-1796907923232-zpe4",
+      "src": "./photos/dsc_7937-96z1.jpg",
+      "title": "Storm Clouds Over Artists Palette",
+      "caption": "Streaks of mint green, turquoise, and gold glowing on the mountainside beneath heavy indigo storm clouds in Death Valley. The contrast between the dark desert sky and mineral-rich rock is unreal.",
+      "tags": [
+        "Nature",
+        "Landscape",
+        "Mountain"
+      ],
+      "date": "2017-09-08",
+      "location": "Death Valley",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 864
+    },
+    {
+      "id": "gh-1796907923232-04n5",
+      "src": "./photos/dsc_7920-etum.jpg",
+      "title": "Waves of Ochre and Rose",
+      "caption": "Eroded by millions of years of wind and ancient lakebeds, the fluted ridges of Zabriskie Point ripple across the desert floor beneath billowing clouds and the distant blue silhouette of the Panamint Mountains.",
+      "tags": [
+        "Travel",
+        "Nature",
+        "Mountain"
+      ],
+      "date": "2017-09-08",
+      "location": "Zabriskie Point",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1346
+    },
+    {
+      "id": "gh-1796907923232-l6ex",
+      "src": "./photos/dsc_7909-ogwe.jpg",
+      "title": "Sculpted Earth Beneath Desert Skies",
+      "caption": "Textured volcanic slopes give way to smooth, mineral-dusted hills of ochre, blush, and pale gold beneath a sharp sandstone crest and drifting afternoon clouds in Death Valley National Park.",
+      "tags": [
+        "Nature",
+        "Mountain",
+        "Landscape"
+      ],
+      "date": "2017-09-08",
+      "location": "Death Valley",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1178
+    },
+    {
+      "id": "gh-1796907923232-bhuz",
+      "src": "./photos/dsc_7441-vot5.jpg",
+      "title": "Celestial Glass in the Harbor Window",
+      "caption": "Framed in rich shadow against the soft blur of a sunlit Vineyard street, emerald suns, indigo stars, and a glowing turquoise chime glow like trapped sea glass in a local boutique window.",
+      "tags": [
+        "Beach",
+        "Nature",
+        "Travel"
+      ],
+      "date": "2016-05-21",
+      "location": "Martha's Vineyard",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-wjyx",
+      "src": "./photos/dsc_7440-3hcs.jpg",
+      "title": "Symphony of Shells and Color",
+      "caption": "Strung beneath woven straw caps and framed beside a miniature lighthouse, cascading strands of seashells, painted blossoms, and bamboo chimes catch the bright coastal daylight in a Vineyard storefront.",
+      "tags": [
+        "Beach",
+        "Travel"
+      ],
+      "date": "2016-05-21",
+      "location": "Marthas Vineyard",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-yjtm",
+      "src": "./photos/dsc_7379-om9m.jpg",
+      "title": "Salt Air & Sea Spray",
+      "caption": "A classic New England lighthouse perched above deep blue Atlantic waters as a motorboat cuts a white wake across the bay along Ogunquit's Marginal Way.",
+      "tags": [
+        "Beach",
+        "Travel",
+        "Nature",
+        "Landscape"
+      ],
+      "date": "2016-05-21",
+      "location": "Main",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-zwyu",
+      "src": "./photos/dsc_7364-ga0w.jpg",
+      "title": "Carved by Time and Current",
+      "caption": "Framed by sunlit evergreens along the canyon rim, terraced cliffs of burnt orange and violet sandstone plunge toward a slender ribbon of green water winding through the heart of the Grand Canyon.",
+      "tags": [
+        "Nature",
+        "Travel",
+        "Landscape"
+      ],
+      "date": "2017-09-04",
+      "location": "Grand Canyon",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796907923232-dj4c",
+      "src": "./photos/dsc_7333-hivi.jpg",
+      "title": "Scarlet Duet by the Stone Wall",
+      "caption": "Framed by soft-focus golden foliage and weathered garden stonework, two deep crimson tulips stand side by side above arching blades of emerald grass.",
+      "tags": [
+        "Macro",
+        "Nature"
+      ],
+      "date": "2026-12-10",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 330,
+      "height": 220
+    },
+    {
+      "id": "gh-1796907923232-5pvq",
+      "src": "./photos/dsc_7306-qtem.jpg",
+      "title": "Untamed Tide",
+      "caption": "Cold ocean swells exploding into white sea spray against dark coastal rock. There is nothing quite like standing by the shoreline and feeling the raw power of the sea.",
+      "tags": [
+        "Beach",
+        "Nature"
+      ],
+      "date": "2016-05-21",
+      "location": "Cape Cod",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1302
+    },
+    {
+      "id": "gh-1796907923232-ll3d",
+      "src": "./photos/dsc_7251-xh4e.jpg",
+      "title": "History Meets the Skyline",
+      "caption": "From the historic brick buildings of Ellis Island to the soaring spire of One World Trade Center across New York Harbor—a timeless view of past and present standing side by side.",
+      "tags": [
+        "City",
+        "Landscape"
+      ],
+      "date": "2017-08-12",
+      "location": "Manhattan",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796905653134-qfec",
       "src": "./photos/imag0360_1-6yas.jpg",
       "title": "Twilight Reflections Along the Shore",
