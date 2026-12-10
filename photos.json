@@ -3,6 +3,186 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796886007847-tgdo",
+      "src": "./photos/snapseed-hzm7.jpg",
+      "title": "Gold on the Vine",
+      "caption": "Pops of bright orange scattered across a quiet, misty field. Nothing beats a moody autumn day at the pumpkin patch.",
+      "tags": [
+        "Nature",
+        "Travel",
+        "Fall"
+      ],
+      "date": "2015-10-06",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2108,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-g7zl",
+      "src": "./photos/img_e6698-6clh.jpg",
+      "title": "Smoke & Spice",
+      "caption": "You can practically hear the sizzle and smell the smoky spices through the screen. Charred to perfection and served piping hot with cooling mint chutney.",
+      "tags": [
+        "Food",
+        "Travel"
+      ],
+      "date": "2015-03-16",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 1912,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-7j4f",
+      "src": "./photos/lupte8047-q709.jpg",
+      "title": "Chasing Trout",
+      "caption": "Knee-deep in cool mountain water, surrounded by lush forest and the steady rush of the river. Nothing beats a quiet morning on the fly.",
+      "tags": [
+        "Travel",
+        "Adventures"
+      ],
+      "date": "2015-07-07",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2078,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-3d2i",
+      "src": "./photos/img_20150613_171207-effects-ki20.jpg",
+      "title": "Pillars of Knowledge",
+      "caption": "Arched stone windows, ornate wrought-iron lanterns, and waving flags stand tall against the Boston skyline—a lasting tribute to a library built by the people, for the people.",
+      "tags": [
+        "Travel",
+        "City",
+        "Architecture"
+      ],
+      "date": "2015-06-13",
+      "location": "Boston Public Library",
+      "camera": "",
+      "settings": "",
+      "width": 1912,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-9g12",
+      "src": "./photos/img_20140907_163704-effects-15ds.jpg",
+      "title": "Historic Giants of Broadway",
+      "caption": "Looking up at the iconic Renaissance Revival tower of 26 Broadway—the historic Standard Oil Building—framed against a crisp blue sky in Lower Manhattan.",
+      "tags": [
+        "Travel",
+        "City",
+        "Architecture"
+      ],
+      "date": "2014-09-07",
+      "location": "New York",
+      "camera": "",
+      "settings": "",
+      "width": 1912,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-nds3",
+      "src": "./photos/img_20140906_142604-effects-97ah.jpg",
+      "title": "Postcard from Boston",
+      "caption": "That unmistakable view rolling into Boston—towering brick chimneys, puffy clouds, and downtown skyscrapers welcoming you to the city.",
+      "tags": [
+        "City",
+        "Travel",
+        "Architecture"
+      ],
+      "date": "2014-09-06",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 1912,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-kw0g",
+      "src": "./photos/img_20140729_180233-effects-57u2.jpg",
+      "title": "A Decade on This Road",
+      "caption": "A decade of memories packed into one familiar stretch of road. Looking at Quincy's Southern Artery brings back ten years of everyday routines, quiet walks, changing seasons, and the place I once called my resident.",
+      "tags": [
+        "Travel",
+        "City"
+      ],
+      "date": "2014-07-29",
+      "location": "Quincy",
+      "camera": "",
+      "settings": "",
+      "width": 1912,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-vomg",
+      "src": "./photos/img_4376-zmkd.jpg",
+      "title": "Salt Air & Cedar Shingles",
+      "caption": "Bathed in warm late-afternoon sun, a weathered beach house flying the Stars and Stripes sits behind blooming Rosa rugosa, dune grass, and a classic Dodge Ram—a quiet snapshot of Old Cape Cod.",
+      "tags": [
+        "Travel"
+      ],
+      "date": "2015-05-30",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 1920,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-o4lu",
+      "src": "./photos/img_2658-mrln.jpg",
+      "title": "Strolling Through Cambridge",
+      "caption": "That signature red-domed cupola standing tall against a clear Cambridge sky. Classic New England campus charm.",
+      "tags": [
+        "Travel",
+        "City"
+      ],
+      "date": "2018-01-26",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 1912,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796886007847-dlzk",
+      "src": "./photos/img_2609-fe5m.jpg",
+      "title": "Winter Stillness on the Charles",
+      "caption": "Draped in smooth ice and framed by bare winter branches, the Charles River rests in quiet solitude—a peaceful pause in the heart of the city.",
+      "tags": [
+        "Travel",
+        "City",
+        "Winter"
+      ],
+      "date": "2018-01-21",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1254
+    },
+    {
+      "id": "gh-1796886007847-0bvq",
+      "src": "./photos/img_2111-v8ic.jpg",
+      "title": "Glass, Light & Canopy",
+      "caption": "Framed through tall glass reflections, warm linear lights and lush indoor trees soften the energy of a multi-level atrium—blending busy daily momentum with timeless architectural poise.",
+      "tags": [
+        "City",
+        "Architecture"
+      ],
+      "date": "2017-11-21",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2164,
+      "height": 1434
+    },
+    {
       "id": "gh-1796883622664-v15e",
       "src": "./photos/dsc_2724-b1my.jpg",
       "title": "The Kanc",
