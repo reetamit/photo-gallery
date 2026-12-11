@@ -3,6 +3,36 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796960923522-xiiw",
+      "src": "./photos/dsc_8215e1-i41e.jpg",
+      "title": "Mirror on Shadow Lake",
+      "caption": "A white mill house with a bright red waterwheel and vibrant peak fall foliage mirror across the still waters of Shadow Lake in Lincoln, New Hampshire.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2017-10-07",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1368
+    },
+    {
+      "id": "gh-1796960923522-tfhx",
+      "src": "./photos/dsc_9936-2zkb.jpg",
+      "title": "Quiet by the Water",
+      "caption": "Across the water, a colorful mix of crimson, amber, and evergreen trees reflects softly on the surface, capturing the relaxed pace of a crisp fall afternoon.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Vermont",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796960756455-wpxp",
       "src": "./photos/_dsc9852-2-8zeg.jpg",
       "title": "Beneath the Gold",
