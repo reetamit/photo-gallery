@@ -3,6 +3,324 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796957047752-l4hu",
+      "src": "./photos/dsc_7235-askk.jpg",
+      "title": "Stars and Skylines",
+      "caption": "A quiet moment along the Jersey City waterfront, where tall rows of American flags frame the distant towers of Lower Manhattan under a wide blue sky.",
+      "tags": [
+        "Travel",
+        "City"
+      ],
+      "date": "2017-08-12",
+      "location": "Jersey City",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1322
+    },
+    {
+      "id": "gh-1796957047752-7xil",
+      "src": "./photos/dsc_7210-ri5s.jpg",
+      "title": "Reflections on the Charles",
+      "caption": "City lights shimmer across the still waters of the Charles River as the Back Bay skyline glows beneath a moody evening sky.",
+      "tags": [
+        "City",
+        "Landscape",
+        "Travel"
+      ],
+      "date": "2017-08-07",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1248
+    },
+    {
+      "id": "gh-1796957047752-j6nj",
+      "src": "./photos/dsc_5797-yn2v.jpg",
+      "title": "Honoring the Fallen",
+      "caption": "Thousands of American flags blanket the hillside around the Soldiers and Sailors Monument on Boston Common during the annual Memorial Day Flag Garden tribute.",
+      "tags": [
+        "City"
+      ],
+      "date": "2017-05-29",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-5zlt",
+      "src": "./photos/dsc_5346-b2b2.jpg",
+      "title": "Crimson Blooms",
+      "caption": "Rows of vibrant pink and red tulips reach toward the spring sky during tulip season on Boston Common.",
+      "tags": [
+        "City",
+        "Festival"
+      ],
+      "date": "2017-05-07",
+      "location": "Boston Commons",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1374
+    },
+    {
+      "id": "gh-1796957047752-kwtp",
+      "src": "./photos/dsc_5273e-18lg.jpg",
+      "title": "Spring at the Public Garden",
+      "caption": "Watching ducks paddle across the water while Swan Boats dock beneath the historic Lagoon Bridge in the Boston Public Garden.",
+      "tags": [
+        "City",
+        "Travel"
+      ],
+      "date": "2017-05-07",
+      "location": "Boston Commons",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1214
+    },
+    {
+      "id": "gh-1796957047752-ab8c",
+      "src": "./photos/dsc_5166_ee-lqog.jpg",
+      "title": "Spring Perch",
+      "caption": "A bright red male cardinal pauses on a branch beneath emerging spring blossoms and soft forest greens.",
+      "tags": [],
+      "date": "2017-05-03",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1356
+    },
+    {
+      "id": "gh-1796957047752-0830",
+      "src": "./photos/dsc_4407-o8ts.jpg",
+      "title": "Russet Canopy",
+      "caption": "A quiet woodland trail disappears beneath a canopy of rich copper and burnt-orange oak leaves. Thick layers of fallen foliage blanket the forest floor, capturing the crisp, rustic beauty of late autumn in the woods.",
+      "tags": [
+        "Fall",
+        "Travel"
+      ],
+      "date": "2016-03-13",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1256
+    },
+    {
+      "id": "gh-1796957047752-esvd",
+      "src": "./photos/dsc_3881-pe4k.jpg",
+      "title": "Winter Miles",
+      "caption": "Tire tracks carve a path down a slushy interstate as falling snow wraps the surrounding woods in quiet fog.",
+      "tags": [
+        "Travel",
+        "Winter"
+      ],
+      "date": "2017-01-07",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1016
+    },
+    {
+      "id": "gh-1796957047752-w0kk",
+      "src": "./photos/dsc_3623-ymmy.jpg",
+      "title": "All Aboard",
+      "caption": "A bright red and green miniature locomotive winds along its shaded track, carrying smiling passengers past lush summer greenery and landscaped gardens.",
+      "tags": [
+        "Travel",
+        "Landscape"
+      ],
+      "date": "2015-08-20",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2166,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-9b91",
+      "src": "./photos/dsc_3261-6u7p.jpg",
+      "title": "Midnight Rush",
+      "caption": "Headlights and taillights streak across the asphalt in bright waves of white and red along a quiet nighttime road.",
+      "tags": [
+        "City"
+      ],
+      "date": "2016-02-04",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-kfp2",
+      "src": "./photos/dsc_2714-z01o.jpg",
+      "title": "Sunlit Pause",
+      "caption": "A small hummingbird rests quietly on a thin branch framed by bright, sun-dappled summer leaves.",
+      "tags": [
+        "Landscape",
+        "Nature"
+      ],
+      "date": "2020-07-04",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2150,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-vuql",
+      "src": "./photos/dsc_2696-nga5.jpg",
+      "title": "Heading North",
+      "caption": "An open stretch of I-93 North leads straight toward the snow-dusted White Mountains framed by peak autumn colors in New Hampshire.",
+      "tags": [
+        "Nature",
+        "Landscape"
+      ],
+      "date": "2016-10-23",
+      "location": "New Hampshire,Mountain",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-sff0",
+      "src": "./photos/dsc_2638-buhs.jpg",
+      "title": "Stargazing in Rhode Island",
+      "caption": "Tucked inside Ninigret Park in Charlestown, New England, Frosty Drew Observatory glows with warm red light beneath a sprawling canopy of stars.",
+      "tags": [
+        "Travel",
+        "Nature"
+      ],
+      "date": "2020-06-19",
+      "location": "Rhode Island",
+      "camera": "",
+      "settings": "",
+      "width": 2150,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-snia",
+      "src": "./photos/dsc_2319-btes.jpg",
+      "title": "Sleepy Hollow Farm",
+      "caption": "Tucked into the rolling hills of Pomfret near Woodstock, Sleepy Hollow Farm is the quintessential picture of a New England autumn.",
+      "tags": [
+        "Landscape",
+        "Nature",
+        "Fall"
+      ],
+      "date": "2016-10-10",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1432
+    },
+    {
+      "id": "gh-1796957047752-crdo",
+      "src": "./photos/dsc_2045-ed3q.jpg",
+      "title": "Holiday Glow at Quincy Market",
+      "caption": "During the holiday season, Faneuil Hall Marketplace transforms into one of Boston's brightest gathering spots.",
+      "tags": [
+        "Travel",
+        "Festival",
+        "City"
+      ],
+      "date": "2015-12-25",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-cwpp",
+      "src": "./photos/dsc_1798-4htr.jpg",
+      "title": "Emerald and Ripples",
+      "caption": "Water droplets glisten on the emerald feathers of a Mallard drake drifting across calm, rippled water.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2015-12-25",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-pjk1",
+      "src": "./photos/dsc_1136-effects-x5gn.jpg",
+      "title": "Timeless Stone",
+      "caption": "Rendered in high-contrast black and white, the weathered stonework, crenellated battlements, and pointed Gothic windows of this historic church tower stand out sharply against a clear sky.",
+      "tags": [
+        "Architecture",
+        "City"
+      ],
+      "date": "2015-05-23",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1306
+    },
+    {
+      "id": "gh-1796957047752-2mk8",
+      "src": "./photos/dsc_0391-7gfu.jpg",
+      "title": "Vineyard Moorings",
+      "caption": "Rows of sailboats sway gently on deep blue water behind a rugged stone jetty on Martha's Vineyard.",
+      "tags": [
+        "Beach",
+        "Nature",
+        "Landscape"
+      ],
+      "date": "2016-07-24",
+      "location": "Martha's Island",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-usku",
+      "src": "./photos/dsc_0310-osxu.jpg",
+      "title": "Coastal Charm",
+      "caption": "Pastel trim, classic cedar shingles, and sunlit front porches line the green lawn of Ocean Park in Oak Bluffs, Martha's Vineyard.",
+      "tags": [
+        "City",
+        "Travel"
+      ],
+      "date": "2016-07-24",
+      "location": "Martha's Vineyard",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796957047752-r06d",
+      "src": "./photos/dsc_0250-6s8q.jpg",
+      "title": "Art at Rest",
+      "caption": "David Phelps's bronze sculpture Pastoral Dreamer lounges barefoot on the brick sidewalk in Edgartown, Martha's Vineyard.",
+      "tags": [
+        "City",
+        "Travel"
+      ],
+      "date": "2016-07-24",
+      "location": "Martha's Vineyard",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796907923232-ue5e",
       "src": "./photos/dsc_8862-f09d.jpg",
       "title": "Spring Along the Tidal Basin",
