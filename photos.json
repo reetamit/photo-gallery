@@ -3,6 +3,96 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796960756455-wpxp",
+      "src": "./photos/_dsc9852-2-8zeg.jpg",
+      "title": "Beneath the Gold",
+      "caption": "Looking straight up into the branches of a towering maple reveals a brilliant ceiling of golden-yellow and amber leaves.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2015-10-25",
+      "location": "",
+      "camera": "",
+      "settings": "",
+      "width": 2136,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796960756455-9hdb",
+      "src": "./photos/dsc_0060-btc9.jpg",
+      "title": "Painted Byway",
+      "caption": "Fiery red and orange trees line a quiet mountain highway beneath a clear, bright blue sky.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Vermont",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796960756455-ccul",
+      "src": "./photos/dsc_0061-27xw.jpg",
+      "title": "Stowe from Road to Sky",
+      "caption": "A red gondola cabin floats over a quiet curve of Route 108 wrapped in vibrant autumn foliage in Stowe, Vermont.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Vermont",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796960756455-fi0b",
+      "src": "./photos/dsc_3282-of88.jpg",
+      "title": "Winter Silence",
+      "caption": "Fresh snow coats a tangle of bare tree branches while misty woods fade gently into the winter haze behind them.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2016-02-05",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796960756455-yny7",
+      "src": "./photos/dsc_8611-1-g77v.jpg",
+      "title": "Morning After the Storm",
+      "caption": "Low morning sun shines through snow-dusted branches while a child plays in fresh snow below.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2017-12-10",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796960756455-yaft",
+      "src": "./photos/dsc_4310-zvkb.jpg",
+      "title": "Sunbeams in the Woods",
+      "caption": "Golden rays of sunlight filter through dense forest trees onto a snowy slope and an empty wooden picnic table.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2017-02-01",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796957047752-l4hu",
       "src": "./photos/dsc_7235-askk.jpg",
       "title": "Stars and Skylines",
