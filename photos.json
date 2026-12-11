@@ -3,6 +3,51 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1796964092332-3t00",
+      "src": "./photos/dsc_1513-qv4s.jpg",
+      "title": "Grain of salt and a slice of lime",
+      "caption": "Rim salted, limes ready, bad decisions loading.",
+      "tags": [
+        "City"
+      ],
+      "date": "2021-10-26",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796964092332-079w",
+      "src": "./photos/img_0515-1yms.jpg",
+      "title": "Eco-Friendly",
+      "caption": "Just doing my part to conserve water today.",
+      "tags": [
+        "City"
+      ],
+      "date": "2017-08-13",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 1076,
+      "height": 1434
+    },
+    {
+      "id": "gh-1796964092332-o63e",
+      "src": "./photos/img_4815-97wz.jpg",
+      "title": "56 Botanicals on the Rocks",
+      "caption": "Keep calm and stay ice cold.",
+      "tags": [
+        "City"
+      ],
+      "date": "2025-07-26",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 1238,
+      "height": 1596
+    },
+    {
       "id": "gh-1796961889945-nqg5",
       "src": "./photos/dsc_5695-1-d1dg.jpg",
       "title": "The Nectar Queue",
