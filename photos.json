@@ -3,6 +3,98 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1797132319997-dhmy",
+      "src": "./photos/untitled_panorama1-jm2y.jpg",
+      "title": "Festive Illumination at Copley Square",
+      "caption": "A panoramic look at Boston's Back Bay dressed in vibrant purple, green, and blue holiday lights, featuring the Fairmont Copley Plaza and the Boston Public Library.",
+      "tags": [
+        "Festival",
+        "City"
+      ],
+      "date": "2017-12-12",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 1017,
+      "height": 301
+    },
+    {
+      "id": "gh-1797132319997-ni1a",
+      "src": "./photos/snow1-9zy0.jpg",
+      "title": "Silence in White",
+      "caption": "The world slows down when the snow begins to fall.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2017-02-12",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797132319997-vroy",
+      "src": "./photos/imag0127-o5h8.jpg",
+      "title": "Lost in the Morning Mist",
+      "caption": "Shot from street level in Back Bay, the iconic blue glass facade of the John Hancock Tower dissolves seamlessly into a blanket of morning fog.",
+      "tags": [
+        "City"
+      ],
+      "date": "2016-10-18",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 822,
+      "height": 1450
+    },
+    {
+      "id": "gh-1797132319997-ukg2",
+      "src": "./photos/dsc_9579-p11t.jpg",
+      "title": "Golden Hour in Acadia",
+      "caption": "Chasing the last rays over the pines in Maine.",
+      "tags": [
+        "Nature",
+        "Landscape"
+      ],
+      "date": "2015-10-10",
+      "location": "Main",
+      "camera": "",
+      "settings": "",
+      "width": 2129,
+      "height": 1075
+    },
+    {
+      "id": "gh-1797132319997-3f00",
+      "src": "./photos/dsc_9462-woev.jpg",
+      "title": "Reflections at Pemaquid Point",
+      "caption": "Nestled among layered coastal rock formations in Bristol, Maine, a quiet tide pool reflects the white tower and red-trimmed bell house of Pemaquid Point Light under an overcast sky.",
+      "tags": [
+        "Travel"
+      ],
+      "date": "2018-08-11",
+      "location": "Maine",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797132319997-vvxv",
+      "src": "./photos/dsc_9275-clgj.jpg",
+      "title": "Lakeside Wings",
+      "caption": "A red-and-white seaplane sits anchored on tranquil waters near a wooden pier, set against rolling green hills, lakeside boathouses, and dramatic cumulus clouds.",
+      "tags": [
+        "Travel"
+      ],
+      "date": "2016-07-02",
+      "location": "Maine",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
       "id": "gh-1796964092332-3t00",
       "src": "./photos/dsc_1513-qv4s.jpg",
       "title": "Grain of salt and a slice of lime",
