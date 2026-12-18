@@ -3,6 +3,127 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1797618313369-bi0n",
+      "src": "./photos/img_0029-p91z.jpg",
+      "title": "Approaching Boston in Monochrome",
+      "caption": "Catching a major city road this quiet feels like stepping into the opening frame of an old film.",
+      "tags": [
+        "City"
+      ],
+      "date": "2016-12-18",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 921,
+      "height": 768
+    },
+    {
+      "id": "gh-1797618313369-hvri",
+      "src": "./photos/dsc_1041-vbro.jpg",
+      "title": "Holiday Lights at Town Hall",
+      "caption": "• Nothing feels quite like a small-town square in December—bright pines on both sides, warm light from the porch, and cars slipping past in streaks of red and gold.",
+      "tags": [
+        "Winter",
+        "City"
+      ],
+      "date": "2026-12-13",
+      "location": "McAdenville",
+      "camera": "NIKON CORPORATION NIKON D7100",
+      "settings": "38mm · f/22 · 8s · ISO 200",
+      "width": 6000,
+      "height": 4000
+    },
+    {
+      "id": "gh-1797618313369-8rol",
+      "src": "./photos/dsc_0107-9uqo.jpg",
+      "title": "Wild Fleabane",
+      "caption": "Half the charm of a summer walk is noticing the wildflowers most people call weeds.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2025-06-01",
+      "location": "Cary",
+      "camera": "NIKON CORPORATION NIKON D7100",
+      "settings": "240mm · f/8 · 1/2500s · ISO 640",
+      "width": 6000,
+      "height": 4000
+    },
+    {
+      "id": "gh-1797618313369-um8i",
+      "src": "./photos/dsc_0666_22-4hc7.jpg",
+      "title": "Stillness on the Cobble Beach",
+      "caption": "A quiet exercise in patience along the water's edge—finding the flat spot on each stone and letting the breeze do the rest.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2021-04-20",
+      "location": "Maine",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797618313369-vs1j",
+      "src": "./photos/dsc_1774-2-elyr.jpg",
+      "title": "Quiet Horizon at Dusk",
+      "caption": "That brief window after sunset when the ridges turn ink blue, tiny valley lights begin to blink on, and the moon claims the sky.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2016-09-04",
+      "location": "Virginia",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1214
+    },
+    {
+      "id": "gh-1797618313369-cqrk",
+      "src": "./photos/dsc_1991-ud2u.jpg",
+      "title": "Downtown Dusk",
+      "caption": "• That stretch of evening when city storefronts turn honey gold and the sky overhead settles into deep cobalt.",
+      "tags": [
+        "City"
+      ],
+      "date": "2015-12-25",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1362
+    },
+    {
+      "id": "gh-1797618313369-rr93",
+      "src": "./photos/dsc_2485-vab5.jpg",
+      "title": "Frosted Pearls on Red Bark",
+      "caption": "Pale blue-white juniper cones catching crisp sunlight against dark evergreen shadows.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2015-08-08",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2166,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797618313369-4asj",
+      "src": "./photos/dsc_2725e-hvg6.jpg",
+      "title": "Autumn Meets First Snow",
+      "caption": "That brief stretch in the woods when neither season is quite ready to give up the frame.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2016-10-23",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1118
+    },
+    {
       "id": "gh-1797564233239-xdt9",
       "src": "./photos/dsc_0071-d3na.jpg",
       "title": "Peak Foliage, Stowe",
