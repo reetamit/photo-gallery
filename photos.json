@@ -3,6 +3,128 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1797564233239-xdt9",
+      "src": "./photos/dsc_0071-d3na.jpg",
+      "title": "Peak Foliage, Stowe",
+      "caption": "Some views really do look like a postcard. Late-season color wraps around Stowe village while the mountains hold the line behind it.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Stowe",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1344
+    },
+    {
+      "id": "gh-1797564233239-nxyi",
+      "src": "./photos/dsc_0102-6mvh.jpg",
+      "title": "October Harvest",
+      "caption": "Choosing just one is always the hardest part when the whole field glows like this.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Stowe",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797564233239-0mmw",
+      "src": "./photos/dsc_0094-8cia.jpg",
+      "title": "Spoked Wheels and Harvest Hues",
+      "caption": "Nothing slows down an autumn afternoon like a weathered farm wagon dressed up for the season.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Stowe",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797564233239-5pq6",
+      "src": "./photos/dsc_0104-68kh.jpg",
+      "title": "Edge of the Valley",
+      "caption": "• Everything about this yard says autumn is settling in—wood stacked for cold nights and color lined up along the sill.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Stowe",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797564233239-75ge",
+      "src": "./photos/dsc_0116_2_original-kpvl.jpg",
+      "title": "Golden Bend",
+      "caption": "Where Red Maples Meet the Split Rail",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Stowe",
+      "camera": "",
+      "settings": "",
+      "width": 2582,
+      "height": 1864
+    },
+    {
+      "id": "gh-1797564233239-a59m",
+      "src": "./photos/dsc_0121-gdfa.jpg",
+      "title": "Old Cabin in the Autumn Woods",
+      "caption": "Years pass, paint fades, and every October the woods dress the old place back up in bright color.",
+      "tags": [
+        "Foliage"
+      ],
+      "date": "2018-10-14",
+      "location": "Stowe",
+      "camera": "",
+      "settings": "",
+      "width": 2208,
+      "height": 1490
+    },
+    {
+      "id": "gh-1797564233239-mycb",
+      "src": "./photos/dsc_0507-vqst.jpg",
+      "title": "First Sun Over the Islands",
+      "caption": "Deep orange and gold spill across Frenchman Bay and its dark islands while early risers gather in silhouette on Cadillac Mountain to greet the morning.",
+      "tags": [
+        "Nature",
+        "Landscape"
+      ],
+      "date": "2021-04-20",
+      "location": "Maine",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797564233239-m1s1",
+      "src": "./photos/dsc_5925-k835.jpg",
+      "title": "Amber Horizon at Low Tide",
+      "caption": "The quietest minutes of the day happen right here, when the surf slows down and the wet sand turns into a mirror.",
+      "tags": [
+        "Landscape",
+        "Travel"
+      ],
+      "date": "2017-06-13",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 988
+    },
+    {
       "id": "gh-1797132319997-dhmy",
       "src": "./photos/untitled_panorama1-jm2y.jpg",
       "title": "Festive Illumination at Copley Square",
