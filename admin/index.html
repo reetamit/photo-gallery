@@ -378,6 +378,26 @@
           </dl>
 
           <div id="lb-tags" class="lb-tags"></div>
+
+          <div class="lb-reactions-bar">
+            <button id="lb-like-btn" type="button" class="lb-like-btn" aria-pressed="false">
+              <svg class="heart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+              <span id="lb-like-label">Like</span>
+              <span id="lb-like-count" class="lb-like-count">0</span>
+            </button>
+          </div>
+
+          <section class="lb-comments-section" aria-label="Public comments">
+            <h3 id="lb-comments-heading" class="lb-comments-heading">Comments (0)</h3>
+            <div id="lb-comments-list" class="lb-comments-list"></div>
+            <form id="lb-comment-form" class="lb-comment-form">
+              <input id="lb-comment-author" type="text" placeholder="Your name" maxlength="60" required />
+              <textarea id="lb-comment-text" rows="2" placeholder="Write a public comment..." maxlength="500" required></textarea>
+              <button type="submit" class="btn btn-primary btn-small">Post Comment</button>
+            </form>
+          </section>
         </aside>
       </div>
 
@@ -591,6 +611,20 @@ git push</code></pre>
           <small class="field-hint">Updates SHA-256 credentials in this browser and commits <code>admin-config.json</code> to GitHub if connected.</small>
           <div class="modal-footer-inline">
             <button type="submit" class="btn btn-secondary">Update Admin Credentials</button>
+          </div>
+        </form>
+
+        <hr class="section-divider" />
+
+        <form id="reactions-api-form" class="form-stack">
+          <h3 class="section-heading">Public Likes &amp; Comments Backend (Optional)</h3>
+          <label class="form-field">
+            <span>Shared Reactions Worker URL</span>
+            <input id="reactions-api-url" type="url" placeholder="https://still-and-light-reactions.yourname.workers.dev" />
+            <small class="field-hint">Optional for GitHub Pages: deploy <code>worker/reactions-worker.js</code> on Cloudflare Workers so likes &amp; comments sync across all visitors globally. Local dev uses built-in storage automatically.</small>
+          </label>
+          <div class="modal-footer-inline">
+            <button type="submit" class="btn btn-secondary">Save Reactions Endpoint</button>
           </div>
         </form>
       </div>

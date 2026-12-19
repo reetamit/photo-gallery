@@ -35,7 +35,7 @@ jobs:
       - name: Prepare static site artifact
         run: |
           mkdir -p _site
-          cp index.html photos.json admin-config.json .nojekyll _site/
+          cp index.html photos.json reactions.json admin-config.json .nojekyll _site/
           cp -r assets css js photos admin _site/
 
       - name: Setup Pages

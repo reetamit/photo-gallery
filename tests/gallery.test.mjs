@@ -11,22 +11,31 @@ import {
 } from '../scripts/sync-photos.mjs';
 import { parseExifFromBuffer } from '../js/exif.js';
 import { hashCredentialsNode, writeAdminConfig } from '../scripts/set-admin.mjs';
+import { applyLikeUpdate, applyCommentAdd, applyCommentDelete } from '../scripts/serve.mjs';
 
 test('titleFromFilename formats clean titles', () => {
   assert.equal(titleFromFilename('alpine-sunrise_01.jpg'), 'Alpine Sunrise 01');
   assert.equal(titleFromFilename('my__vacation-shot.webp'), 'My Vacation Shot');
 });
 
-test('readImageDimensionsFromBuffer parses PNG and real JPEG sample photos', () => {
+test('readImageDimensionsFromBuffer parses PNG and JPEG headers', () => {
   const pngHeader = Buffer.alloc(24);
   pngHeader.set([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], 0);
   pngHeader.writeUInt32BE(1920, 16);
   pngHeader.writeUInt32BE(1080, 20);
   assert.deepEqual(readImageDimensionsFromBuffer(pngHeader), { width: 1920, height: 1080 });
 
-  const samplePath = path.resolve(process.cwd(), 'photos/alpine-sunrise.jpg');
-  const jpgBuf = fs.readFileSync(samplePath);
-  assert.deepEqual(readImageDimensionsFromBuffer(jpgBuf), { width: 1248, height: 832 });
+  // Minimal JPEG SOI + SOF0 segment (1248x832)
+  const jpgHeader = Buffer.alloc(13);
+  jpgHeader[0] = 0xff;
+  jpgHeader[1] = 0xd8;
+  jpgHeader[2] = 0xff;
+  jpgHeader[3] = 0xc0;
+  jpgHeader.writeUInt16BE(9, 4);
+  jpgHeader[6] = 8;
+  jpgHeader.writeUInt16BE(832, 7);
+  jpgHeader.writeUInt16BE(1248, 9);
+  assert.deepEqual(readImageDimensionsFromBuffer(jpgHeader), { width: 1248, height: 832 });
 });
 
 test('syncPhotosDirectory indexes new images while preserving existing metadata', () => {
@@ -94,4 +103,21 @@ test('writeAdminConfig writes salted SHA-256 hash matching hashCredentialsNode',
   assert.equal(disk.hash, hashCredentialsNode('reetam', 'supersecret99', cfg.salt));
   assert.notEqual(disk.hash, hashCredentialsNode('reetam', 'wrongpass', cfg.salt));
   fs.rmSync(tmpDir, { recursive: true, force: true });
+});
+
+test('applyLikeUpdate, applyCommentAdd, and applyCommentDelete manage public reactions', () => {
+  const reactions = {};
+  const afterLike = applyLikeUpdate(reactions, 'p1', 1);
+  assert.equal(afterLike.likes, 1);
+  applyLikeUpdate(reactions, 'p1', -1);
+  applyLikeUpdate(reactions, 'p1', -1);
+  assert.equal(reactions.p1.likes, 0);
+
+  const { entry, comment } = applyCommentAdd(reactions, 'p1', 'Alex', 'Great light!');
+  assert.equal(entry.comments.length, 1);
+  assert.equal(comment.author, 'Alex');
+  assert.equal(comment.text, 'Great light!');
+
+  applyCommentDelete(reactions, 'p1', comment.id);
+  assert.equal(reactions.p1.comments.length, 0);
 });

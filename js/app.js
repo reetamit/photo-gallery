@@ -28,18 +28,30 @@ import {
   hashCredentials,
   saveLocalAdminOverride,
 } from './admin-auth.js';
+import {
+  loadLikedPhotoIds,
+  saveLikedPhotoIds,
+  loadSavedCommentAuthor,
+  saveCommentAuthor,
+  fetchAllReactions,
+  togglePhotoLike,
+  addPhotoComment,
+  deletePhotoComment,
+} from './reactions.js';
 
 const IS_ADMIN_PAGE = document.documentElement.dataset.adminMode === 'true';
 const BASE_PATH = IS_ADMIN_PAGE ? '..' : '.';
 
 const state = {
   isAdminAuthenticated: false,
-  manifestMeta: { title: 'Still & Light', subtitle: 'Curated Light & Moments' },
+  manifestMeta: { title: 'Still & Light', subtitle: 'Curated Light & Moments', reactionsApiUrl: '' },
   publishedPhotos: [],
   localPhotos: [],
   overrides: IS_ADMIN_PAGE ? loadPublishedOverrides() : {},
   prefs: loadPrefs(),
   ghConfig: loadGitHubConfig(),
+  reactions: {},
+  likedIds: loadLikedPhotoIds(),
   activeTag: 'all',
   searchQuery: '',
   filteredPhotos: [],
@@ -73,6 +85,9 @@ function cacheElements() {
     'lb-title', 'lb-caption', 'lb-date', 'lb-location', 'lb-camera',
     'lb-settings', 'lb-dims', 'lb-tags', 'lb-filmstrip',
     'lb-date-row', 'lb-location-row', 'lb-camera-row', 'lb-settings-row', 'lb-dims-row',
+    'lb-like-btn', 'lb-like-label', 'lb-like-count', 'lb-comments-heading',
+    'lb-comments-list', 'lb-comment-form', 'lb-comment-author', 'lb-comment-text',
+    'reactions-api-form', 'reactions-api-url',
     'add-modal', 'drop-zone', 'file-input', 'url-add-form', 'url-photo-input',
     'staging-section', 'staging-count', 'batch-tags-input', 'apply-batch-tags-btn',
     'staging-list', 'save-destination-label', 'save-local-btn', 'save-github-btn',
@@ -317,7 +332,120 @@ function createPhotoCard(photo, index, isMasonry) {
     }
   });
 
+  // Always-visible corner Like & Comment pills
+  const reactions = getPhotoReactions(photo.id);
+  const isLiked = state.likedIds.has(photo.id);
+
+  const corner = document.createElement('div');
+  corner.className = 'card-reactions-corner';
+
+  const likeBtn = document.createElement('button');
+  likeBtn.type = 'button';
+  likeBtn.className = `card-reaction-pill card-like-btn${isLiked ? ' liked' : ''}`;
+  likeBtn.dataset.photoId = photo.id;
+  likeBtn.dataset.photoTitle = photo.title || 'photo';
+  likeBtn.setAttribute('aria-pressed', String(isLiked));
+  likeBtn.setAttribute('aria-label', `${isLiked ? 'Unlike' : 'Like'} ${photo.title || 'photo'} (${reactions.likes})`);
+  likeBtn.innerHTML = `<svg class="heart-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="like-count">${reactions.likes}</span>`;
+  likeBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    handleLikeToggle(photo.id);
+  });
+
+  const commentBtn = document.createElement('button');
+  commentBtn.type = 'button';
+  commentBtn.className = 'card-reaction-pill card-comment-btn';
+  commentBtn.dataset.photoId = photo.id;
+  commentBtn.dataset.photoTitle = photo.title || 'photo';
+  commentBtn.setAttribute('aria-label', `Comments on ${photo.title || 'photo'} (${reactions.comments.length})`);
+  commentBtn.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="comment-count">${reactions.comments.length}</span>`;
+  commentBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    openLightbox(index, true);
+  });
+
+  corner.append(likeBtn, commentBtn);
+  frame.appendChild(corner);
+
   return card;
+}
+
+function getPhotoReactions(photoId) {
+  const entry = state.reactions[photoId];
+  return {
+    likes: entry && typeof entry.likes === 'number' ? entry.likes : 0,
+    comments: entry && Array.isArray(entry.comments) ? entry.comments : [],
+  };
+}
+
+function updateCardReactionPills(photoId) {
+  const { likes, comments } = getPhotoReactions(photoId);
+  const isLiked = state.likedIds.has(photoId);
+
+  document.querySelectorAll(`.card-like-btn[data-photo-id="${CSS.escape(photoId)}"]`).forEach((btn) => {
+    btn.classList.toggle('liked', isLiked);
+    btn.setAttribute('aria-pressed', String(isLiked));
+    const title = btn.dataset.photoTitle || 'photo';
+    btn.setAttribute('aria-label', `${isLiked ? 'Unlike' : 'Like'} ${title} (${likes})`);
+    const countEl = btn.querySelector('.like-count');
+    if (countEl) countEl.textContent = String(likes);
+  });
+
+  document.querySelectorAll(`.card-comment-btn[data-photo-id="${CSS.escape(photoId)}"]`).forEach((btn) => {
+    const title = btn.dataset.photoTitle || 'photo';
+    btn.setAttribute('aria-label', `Comments on ${title} (${comments.length})`);
+    const countEl = btn.querySelector('.comment-count');
+    if (countEl) countEl.textContent = String(comments.length);
+  });
+}
+
+function formatCommentDate(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '';
+  return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+async function handleLikeToggle(photoId) {
+  const currentlyLiked = state.likedIds.has(photoId);
+  const prev = getPhotoReactions(photoId);
+  const nextLikes = Math.max(0, prev.likes + (currentlyLiked ? -1 : 1));
+
+  if (currentlyLiked) {
+    state.likedIds.delete(photoId);
+  } else {
+    state.likedIds.add(photoId);
+  }
+  saveLikedPhotoIds(state.likedIds);
+
+  state.reactions[photoId] = {
+    likes: nextLikes,
+    comments: prev.comments,
+  };
+
+  updateCardReactionPills(photoId);
+  if (state.lightboxIndex >= 0 && state.filteredPhotos[state.lightboxIndex]?.id === photoId) {
+    renderLightboxReactions(state.filteredPhotos[state.lightboxIndex]);
+  }
+
+  try {
+    const remote = await togglePhotoLike(photoId, currentlyLiked, {
+      reactionsApiUrl: state.manifestMeta.reactionsApiUrl,
+      basePath: BASE_PATH,
+    });
+    if (remote && typeof remote.likes === 'number') {
+      state.reactions[photoId] = {
+        likes: remote.likes,
+        comments: Array.isArray(remote.comments) ? remote.comments : prev.comments,
+      };
+      updateCardReactionPills(photoId);
+      if (state.lightboxIndex >= 0 && state.filteredPhotos[state.lightboxIndex]?.id === photoId) {
+        renderLightboxReactions(state.filteredPhotos[state.lightboxIndex]);
+      }
+    }
+  } catch {
+    // Keep optimistic update
+  }
 }
 
 function renderGallery() {
@@ -407,14 +535,28 @@ function formatMonthYear(dateStr) {
 }
 
 /* Lightbox */
-function openLightbox(index) {
+function openLightbox(index, focusComments = false) {
   if (index < 0 || index >= state.filteredPhotos.length) return;
   state.lightboxIndex = index;
   state.lightboxZoomed = false;
+  if (focusComments) {
+    state.lightboxInfoOpen = true;
+  }
   els['lb-image-wrap'].classList.remove('zoomed');
   els['lightbox'].classList.remove('hidden');
   document.body.style.overflow = 'hidden';
   renderLightbox();
+
+  if (focusComments && els['lb-comment-text']) {
+    setTimeout(() => {
+      els['lb-comment-text'].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (els['lb-comment-author'] && !els['lb-comment-author'].value) {
+        els['lb-comment-author'].focus();
+      } else {
+        els['lb-comment-text'].focus();
+      }
+    }, 60);
+  }
 }
 
 function closeLightbox() {
@@ -487,6 +629,8 @@ function renderLightbox() {
   els['lb-sidebar'].classList.toggle('hidden', !state.lightboxInfoOpen);
   els['lb-info-btn'].classList.toggle('active', state.lightboxInfoOpen);
 
+  renderLightboxReactions(photo);
+
   const strip = els['lb-filmstrip'];
   strip.innerHTML = '';
   state.filteredPhotos.forEach((p, idx) => {
@@ -508,6 +652,86 @@ function renderLightbox() {
   const activeThumb = strip.children[state.lightboxIndex];
   if (activeThumb) {
     activeThumb.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+  }
+}
+
+function renderLightboxReactions(photo) {
+  if (!photo || !els['lb-like-btn']) return;
+  const { likes, comments } = getPhotoReactions(photo.id);
+  const isLiked = state.likedIds.has(photo.id);
+
+  els['lb-like-btn'].classList.toggle('liked', isLiked);
+  els['lb-like-btn'].setAttribute('aria-pressed', String(isLiked));
+  els['lb-like-label'].textContent = isLiked ? 'Liked' : 'Like';
+  els['lb-like-count'].textContent = String(likes);
+
+  els['lb-comments-heading'].textContent = `Comments (${comments.length})`;
+  const list = els['lb-comments-list'];
+  list.innerHTML = '';
+
+  if (comments.length === 0) {
+    const empty = document.createElement('p');
+    empty.className = 'lb-comments-empty';
+    empty.textContent = 'No comments yet. Be the first to share a thought!';
+    list.appendChild(empty);
+  } else {
+    for (const c of comments) {
+      const item = document.createElement('div');
+      item.className = 'lb-comment-item';
+
+      const head = document.createElement('div');
+      head.className = 'lb-comment-head';
+
+      const author = document.createElement('span');
+      author.className = 'lb-comment-author';
+      author.textContent = c.author || 'Visitor';
+
+      const meta = document.createElement('span');
+      meta.className = 'lb-comment-meta';
+      meta.textContent = formatCommentDate(c.createdAt);
+
+      if (IS_ADMIN_PAGE) {
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'lb-comment-del';
+        del.textContent = 'Delete';
+        del.addEventListener('click', async () => {
+          try {
+            const res = await deletePhotoComment(photo.id, c.id, {
+              reactionsApiUrl: state.manifestMeta.reactionsApiUrl,
+              basePath: BASE_PATH,
+            });
+            const current = getPhotoReactions(photo.id);
+            state.reactions[photo.id] = {
+              likes: res && typeof res.likes === 'number' ? res.likes : current.likes,
+              comments:
+                res && Array.isArray(res.comments)
+                  ? res.comments
+                  : current.comments.filter((x) => x.id !== c.id),
+            };
+            renderLightboxReactions(photo);
+            updateCardReactionPills(photo.id);
+            showToast('Comment removed.', 'info');
+          } catch {
+            showToast('Could not remove comment.', 'error');
+          }
+        });
+        meta.appendChild(del);
+      }
+
+      head.append(author, meta);
+
+      const text = document.createElement('p');
+      text.className = 'lb-comment-text';
+      text.textContent = c.text || '';
+
+      item.append(head, text);
+      list.appendChild(item);
+    }
+  }
+
+  if (els['lb-comment-author'] && !els['lb-comment-author'].value) {
+    els['lb-comment-author'].value = loadSavedCommentAuthor();
   }
 }
 
@@ -782,7 +1006,7 @@ async function saveStagedLocally() {
 }
 
 function buildManifestObject(photosList) {
-  return {
+  const out = {
     title: state.manifestMeta.title,
     subtitle: state.manifestMeta.subtitle,
     photos: photosList.map((p) => ({
@@ -799,6 +1023,10 @@ function buildManifestObject(photosList) {
       height: p.height || 800,
     })),
   };
+  if (state.manifestMeta.reactionsApiUrl) {
+    out.reactionsApiUrl = state.manifestMeta.reactionsApiUrl;
+  }
+  return out;
 }
 
 async function publishItemsToGitHub(itemsToPublish, removeLocalIds = []) {
@@ -989,6 +1217,9 @@ function openGitHubSettingsModal() {
   if (els['cred-password']) {
     els['cred-password'].value = '';
   }
+  if (els['reactions-api-url']) {
+    els['reactions-api-url'].value = state.manifestMeta.reactionsApiUrl || '';
+  }
   openModal('github-modal');
 }
 
@@ -1096,6 +1327,42 @@ function bindGalleryEvents() {
   };
   els['lb-zoom-btn'].addEventListener('click', toggleZoom);
   els['lb-img'].addEventListener('click', toggleZoom);
+
+  els['lb-like-btn'].addEventListener('click', () => {
+    const photo = state.filteredPhotos[state.lightboxIndex];
+    if (photo) handleLikeToggle(photo.id);
+  });
+
+  els['lb-comment-form'].addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const photo = state.filteredPhotos[state.lightboxIndex];
+    if (!photo) return;
+    const author = els['lb-comment-author'].value.trim() || 'Visitor';
+    const text = els['lb-comment-text'].value.trim();
+    if (!text) return;
+
+    saveCommentAuthor(author);
+    try {
+      const res = await addPhotoComment(photo.id, author, text, {
+        reactionsApiUrl: state.manifestMeta.reactionsApiUrl,
+        basePath: BASE_PATH,
+      });
+      const current = getPhotoReactions(photo.id);
+      state.reactions[photo.id] = {
+        likes: res && typeof res.likes === 'number' ? res.likes : current.likes,
+        comments:
+          res && Array.isArray(res.comments)
+            ? res.comments
+            : [...current.comments, res.comment],
+      };
+      els['lb-comment-text'].value = '';
+      renderLightboxReactions(photo);
+      updateCardReactionPills(photo.id);
+      showToast('Comment posted.', 'success');
+    } catch (err) {
+      showToast(err.message || 'Could not post comment.', 'error');
+    }
+  });
 
   // Admin-only bindings
   if (IS_ADMIN_PAGE) {
@@ -1310,12 +1577,36 @@ function bindGalleryEvents() {
       }
       els['cred-password'].value = '';
     });
+
+    els['reactions-api-form'].addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const apiUrl = els['reactions-api-url'].value.trim();
+      state.manifestMeta.reactionsApiUrl = apiUrl;
+      if (isGitHubConfigured(state.ghConfig)) {
+        try {
+          const res = await commitGalleryChanges(state.ghConfig, {
+            updatedManifest: buildManifestObject(state.publishedPhotos),
+            commitMessage: apiUrl ? 'Configure public reactions API endpoint' : 'Clear public reactions API endpoint',
+          });
+          showToast('Saved reactions endpoint to GitHub!', 'success');
+          startDeployPolling(res.commitSha, res.commitUrl);
+        } catch (err) {
+          showToast(`GitHub save failed: ${err.message}`, 'error');
+        }
+      } else {
+        showToast('Connect GitHub Sync to save reactions endpoint to photos.json.', 'info');
+      }
+    });
   }
 
   // Keyboard shortcuts
   document.addEventListener('keydown', (e) => {
+    const tag = e.target && e.target.tagName;
+    const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+
     if (!els['lightbox'].classList.contains('hidden')) {
       if (e.key === 'Escape') closeLightbox();
+      else if (isTyping) return;
       else if (e.key === 'ArrowLeft') stepLightbox(-1);
       else if (e.key === 'ArrowRight') stepLightbox(1);
       else if (e.key.toLowerCase() === 'i') {
@@ -1352,6 +1643,7 @@ async function loadManifest() {
     state.manifestMeta = {
       title: data.title || 'Still & Light',
       subtitle: data.subtitle || 'Curated Light & Moments',
+      reactionsApiUrl: data.reactionsApiUrl || '',
     };
     state.publishedPhotos = Array.isArray(data.photos) ? data.photos : [];
   } catch {
@@ -1365,6 +1657,14 @@ async function loadManifest() {
     : `${state.manifestMeta.title} — Photo Gallery`;
 }
 
+async function loadReactions() {
+  const res = await fetchAllReactions({
+    reactionsApiUrl: state.manifestMeta.reactionsApiUrl,
+    basePath: BASE_PATH,
+  });
+  state.reactions = res.data || {};
+}
+
 async function enterGalleryWorkspace() {
   const activeView = state.prefs.view || 'masonry';
   document.querySelectorAll('.view-switcher .icon-btn').forEach((btn) => {
@@ -1376,7 +1676,8 @@ async function enterGalleryWorkspace() {
   bindGalleryEvents();
   updateGitHubStatusUI();
 
-  const tasks = [loadManifest()];
+  await loadManifest();
+  const tasks = [loadReactions()];
   if (IS_ADMIN_PAGE && state.isAdminAuthenticated) {
     tasks.push(
       getAllLocalPhotos().then((items) => {
@@ -1446,4 +1747,7 @@ async function init() {
 
 init();
 
-document.getElementById("copyright-year").textContent = new Date().getFullYear();
+const copyrightYearEl = document.getElementById('copyright-year');
+if (copyrightYearEl) {
+  copyrightYearEl.textContent = String(new Date().getFullYear());
+}
