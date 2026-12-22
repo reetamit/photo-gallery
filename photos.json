@@ -3,6 +3,21 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1797911372087-ubr4",
+      "src": "./photos/dsc_6166-zlxb.jpg",
+      "title": "Meadow Magic",
+      "caption": "Watching the evening sky turn to spun gold behind a quiet veil of meadow reeds.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2015-07-05",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2136,
+      "height": 1434
+    },
+    {
       "id": "gh-1797911303169-85bt",
       "src": "./photos/dsc_0852-hewg.jpg",
       "title": "Celestial Crescent",
