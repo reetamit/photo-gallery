@@ -3,6 +3,157 @@
   "subtitle": "Curated Light & Moments",
   "photos": [
     {
+      "id": "gh-1797911303169-85bt",
+      "src": "./photos/dsc_0852-hewg.jpg",
+      "title": "Celestial Crescent",
+      "caption": "Watching the moon take a bite out of the sun.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2021-06-10",
+      "location": "Weymouth",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797911303169-wuxi",
+      "src": "./photos/dsc_1064-lw0q.jpg",
+      "title": "Morning Glass",
+      "caption": "Finding a little peace by the water today.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2016-08-27",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1186
+    },
+    {
+      "id": "gh-1797911303169-5m8n",
+      "src": "./photos/dsc_1185-zq6p.jpg",
+      "title": "Country Road Under Cirrus Skies",
+      "caption": "• Sometimes the best therapy is a long drive with no destination in mind.",
+      "tags": [
+        "Nature",
+        "Travel"
+      ],
+      "date": "2021-09-25",
+      "location": "Upstate NewYork",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1318
+    },
+    {
+      "id": "gh-1797911303169-aw4u",
+      "src": "./photos/dsc_1875-trot.jpg",
+      "title": "Timeless Streets",
+      "caption": "Trying to decide if I’m in the 1950s or today.",
+      "tags": [
+        "Travel"
+      ],
+      "date": "2016-09-05",
+      "location": "West Virginia",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1346
+    },
+    {
+      "id": "gh-1797911303169-nkjg",
+      "src": "./photos/dsc_1923-2-1kzp.jpg",
+      "title": "Amber Twilight",
+      "caption": "Golden Hour Maxed Out. Rooftop Silhouettes at Dusk",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2016-09-09",
+      "location": "Hull",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797911303169-f6va",
+      "src": "./photos/dsc_2776-zxtz.jpg",
+      "title": "Stillness in the Pines",
+      "caption": "Sunlight breaking through a winter wonderland.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2016-01-18",
+      "location": "Boston",
+      "camera": "",
+      "settings": "",
+      "width": 2194,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797911303169-b3gd",
+      "src": "./photos/dsc_3048-esc3.jpg",
+      "title": "Neck Pain Worth It",
+      "caption": "Crossing bridges and catching angles.",
+      "tags": [
+        "City"
+      ],
+      "date": "2016-01-24",
+      "location": "Rhode Island",
+      "camera": "",
+      "settings": "",
+      "width": 2196,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797911303169-ufua",
+      "src": "./photos/dsc_3602-huqo.jpg",
+      "title": "Looks scenic, feels freezing",
+      "caption": "Even when everything around it freezes over, the river keeps moving forward.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2016-12-25",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797911303169-gw8g",
+      "src": "./photos/dsc_3616-ifsm.jpg",
+      "title": "Straight out of a winter fairy tale",
+      "caption": "Step into a storybook world where time slows down and every branch is dusted in frost.",
+      "tags": [
+        "Winter"
+      ],
+      "date": "2016-12-25",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2152,
+      "height": 1434
+    },
+    {
+      "id": "gh-1797911303169-g7be",
+      "src": "./photos/dsc_5841ee-n1ip.jpg",
+      "title": "DSC 5841ee",
+      "caption": "Where magic flows like water.",
+      "tags": [
+        "Nature"
+      ],
+      "date": "2017-06-03",
+      "location": "New Hampshire",
+      "camera": "",
+      "settings": "",
+      "width": 2220,
+      "height": 1384
+    },
+    {
       "id": "gh-1797618313369-bi0n",
       "src": "./photos/img_0029-p91z.jpg",
       "title": "Approaching Boston in Monochrome",
